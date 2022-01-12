@@ -131,13 +131,13 @@ CHIP Or8Way {
     OUT out;
 
     PARTS:
-    Or(a=in[0], b=in[1], out=t1);
-    Or(a=in[2], b=t1, out=t2);
-    Or(a=in[3], b=t2, out=t3);
-    Or(a=in[4], b=t3, out=t4);
-    Or(a=in[5], b=t4, out=t5);
-    Or(a=in[6], b=t5, out=t6);
-    Or(a=in[7], b=t6, out=out);
+    Or(a=in[0], b=in[1], out=c1);
+    Or(a=in[2], b=c1, out=c2);
+    Or(a=in[3], b=c2, out=c3);
+    Or(a=in[4], b=c3, out=c4);
+    Or(a=in[5], b=c4, out=c5);
+    Or(a=in[6], b=c5, out=c6);
+    Or(a=in[7], b=c6, out=out);
 }
 ```
 # Mux4Way16
