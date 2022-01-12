@@ -19,3 +19,22 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
+
+# And
+```
+/**
+ * And gate: 
+ * out = 1 if (a == 1 and b == 1)
+ *       0 otherwise
+ */
+
+CHIP And {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Nand(a = a, b = b, out = nab);
+    Not(in = nab, out = out);
+}
+```
