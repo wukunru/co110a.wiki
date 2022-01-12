@@ -1,4 +1,4 @@
-#RAM64
+# RAM64
 ```
 CHIP RAM64 {
     IN in[16], load, address[6];
@@ -18,7 +18,7 @@ CHIP RAM64 {
     Mux8Way16(a=c0,b=c1,c=c2,d=c3,e=c4,f=c5,g=c6,h=c7,sel=address[3..5],out=out);
 }
 ```
-#RAM512
+# RAM512
 ```
 CHIP RAM512 {
     IN in[16], load, address[9];
