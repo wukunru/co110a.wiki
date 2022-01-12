@@ -155,9 +155,9 @@ CHIP Mux4Way16 {
     OUT out[16];
 
     PARTS:
-    Mux16(a=a, b=b, sel=sel[0], out=x);
-    Mux16(a=c, b=d, sel=sel[0], out=y);
-    Mux16(a=x, b=y, sel=sel[1], out=out);
+    Mux16(a=a, b=b, sel=sel[0], out=c1);
+    Mux16(a=c, b=d, sel=sel[0], out=c2);
+    Mux16(a=c1, b=c2, sel=sel[1], out=out);
 }
 ```
 # Mux8Way16
@@ -177,9 +177,9 @@ CHIP Mux8Way16 {
     OUT out[16];
 
     PARTS:
-    Mux4Way16(a=a, b=b, c=c, d=d, sel=sel[0..1], out=x);
-    Mux4Way16(a=e, b=f, c=g, d=h, sel=sel[0..1], out=y);
-    Mux16(a=x, b=y, sel=sel[2], out=out);
+    Mux4Way16(a=a, b=b, c=c, d=d, sel=sel[0..1], out=c1);
+    Mux4Way16(a=e, b=f, c=g, d=h, sel=sel[0..1], out=c2);
+    Mux16(a=c1, b=c2, sel=sel[2], out=out);
 }
 ```
 # DMux4Way
@@ -220,11 +220,11 @@ CHIP DMux8Way {
     OUT a, b, c, d, e, f, g, h;
 
     PARTS:
-    Not(in=sel[2], out=nsel2);
-    And(a=nsel2,  b=in, out=inABCD);
-    And(a=sel[2], b=in, out=inEFGH);
-
-    DMux4Way(in=inABCD, sel=sel[0..1], a=a, b=b, c=c, d=d);
-    DMux4Way(in=inEFGH, sel=sel[0..1], a=e, b=f, c=g, d=h);
+    // Put your code here:
+    DMux(in=in, sel=sel[2], a=c1, b=c2);
+    DMux(in=c1, sel=sel[0], a=a, b=b);
+    DMux(in=c2, sel=sel[0], a=e, b=f);
+    DMux(in=c1, sel=sel[1], a=c, b=d);
+    DMux(in=c2, sel=sel[1], a=g, b=h);
 }
 ```
