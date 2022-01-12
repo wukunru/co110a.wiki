@@ -1,4 +1,5 @@
 # Not
+```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
@@ -17,3 +18,4 @@ CHIP Not {
     // Put your code here:
     Nand(a=in, b=in, out=out);
 }
+```
