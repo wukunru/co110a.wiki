@@ -1,4 +1,4 @@
-**![](271274981_1305210419952960_1423328532937875549_n.jpg)**# Not16
+![https://github.com/wukunru/co110a/blob/master/received_1305210416619627.jpeg](https://github.com/wukunru/co110a/blob/master/received_1305210416619627.jpeg)**![](271274981_1305210419952960_1423328532937875549_n.jpg)**# Not16
 ```
 /**
  * 16-bit Not:
@@ -229,3 +229,4 @@ CHIP DMux8Way {
 }
 ```
 
+![https://github.com/wukunru/co110a/blob/master/received_1305210416619627.jpeg](https://github.com/wukunru/co110a/blob/master/received_1305210416619627.jpeg)
